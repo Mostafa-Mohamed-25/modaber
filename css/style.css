@@ -1,0 +1,1329 @@
+@font-face {
+  font-family: Arabic-bold;
+  src: url(../fonts/IBMPlexSansArabic-Bold.ttf);
+  font-weight: 700;
+}
+@font-face {
+  font-family: Arabic-Medium;
+  src: url(../fonts/IBMPlexSansArabic-Medium.ttf);
+  font-weight: 500;
+}
+@font-face {
+  font-family: Arabic-SemiBold;
+  src: url(../fonts/IBMPlexSansArabic-SemiBold.ttf);
+  font-weight: 600;
+}
+body::-webkit-scrollbar {
+  display: none;
+}
+:root {
+  --bold: Arabic-bold;
+  --semi-bold: Arabic-SemiBold;
+  --medium: Arabic-Medium;
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+ul {
+  list-style: none;
+}
+/* side slider */
+aside {
+  display: none;
+}
+/* main */
+main {
+  padding: 16px;
+  background-color: #f9fafb;
+}
+/* *************** start header ******************* */
+header {
+  display: flex;
+  flex-flow: column wrap;
+  gap: 1rem;
+  padding: 1rem;
+  border: 1px solid #f3f4f680;
+  box-shadow: 2px 2px 2px #00000033;
+  border-radius: 10px;
+  margin-bottom: 24px;
+}
+
+/* header icon */
+.header-icon {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.header-icon .Icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: linear-gradient(to right bottom, #155dfb 0%, #432dd7 100%);
+  width: 3rem;
+  height: 3rem;
+  border-radius: 1rem;
+  color: #fff;
+}
+/* icon text */
+.header-icon .Icon-Text h1 {
+  font-family: var(--bold);
+  font-size: 1.5rem;
+  line-height: 2rem;
+}
+.header-icon .Icon-Text p {
+  font-family: var(--semi-bold);
+  font-size: 0.75rem;
+  line-height: 1rem;
+  margin-top: 4px;
+  color: #4a5565;
+}
+/* header avatar */
+.header-Avatar {
+  display: flex;
+  flex-flow: row-reverse wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* header image */
+.header-Avatar .Avatar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 12px;
+  background-color: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 0 0;
+  transition: all 0.3s;
+}
+.header-Avatar .text {
+  display: none;
+}
+.header-Avatar .Avatar:hover {
+  box-shadow: 1px 3px 3px #00000033;
+}
+.header-Avatar .Avatar img {
+  width: 32px;
+  height: 32px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+/* avatar icon */
+.header-Avatar .Icons {
+  display: flex;
+  flex-flow: row-reverse wrap;
+  gap: 4px;
+}
+.header-Avatar .Icons .ring-icon,
+.search-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 30px;
+  height: 30px;
+  background-color: #fff;
+  color: #4a5565;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  position: relative;
+  transition: all 0.5s;
+}
+.header-Avatar .Icons .ring-icon:hover {
+  background-color: #f3f4f6;
+  color: #465060;
+}
+.header-Avatar .Icons .search-icon:hover {
+  background-color: #f3f4f6;
+  color: #465060;
+}
+.header-Avatar .Icons .ring-icon span {
+  width: 12px;
+  height: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: red;
+  font-family: Arabic-SemiBold;
+  color: #fff;
+  border-radius: 50%;
+  font-size: 12px;
+  line-height: 16px;
+  position: absolute;
+  top: -5px;
+  right: -2px;
+}
+/* active status */
+header .Active-Status {
+  display: none;
+}
+header .sm-Active-Status {
+  display: flex;
+  flex-flow: row-reverse wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  background-color: #f0fdf4;
+  border: 1px solid #dcfce7;
+  border-radius: 12px;
+  font-family: var(--medium);
+  font-size: 12px;
+  color: oklch(0.527 0.154 150.069);
+}
+header .sm-Active-Status .Active {
+  width: 8px;
+  height: 8px;
+  background-color: #00c950;
+  opacity: 1;
+  border-radius: 50%;
+  animation-name: active;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+}
+@keyframes active {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.2;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+/* *************** end header ******************* */
+/* ************************* start 1st sec **********************/
+.Inf-sec {
+  display: grid;
+  grid-template-rows: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 24px;
+}
+.Inf-sec .Inf-Card1,
+.Inf-Card2,
+.Inf-Card3 {
+  background-color: #fff;
+  padding: 2rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  font-family: var(--semi-bold);
+}
+.Inf-sec .Inf-Card1 p,
+.Inf-Card2 p,
+.Inf-Card3 p {
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #6a7282;
+}
+.Inf-sec .Inf-Card1 > span,
+.Inf-Card2 > span,
+.Inf-Card3 > span {
+  font-family: var(--bold);
+  font-size: 30px;
+}
+.Inf-sec .Inf-Card1 > span,
+.Inf-Card2 > span,
+.Inf-Card3 > span {
+  font-family: var(--bold);
+  font-size: 30px;
+}
+.Inf-sec .Inf-Card1 .Pct,
+.Inf-Card2 .Pct,
+.Inf-Card3 .Pct {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  color: #00a63e;
+  font-size: 14px;
+}
+.Inf-sec .Inf-Card1 .Pct i,
+.Inf-Card2 .Pct i,
+.Inf-Card3 .Pct i {
+  margin-left: 4px;
+}
+.Inf-Card3 .Pct {
+  color: #e7000b;
+}
+/* ************************* end 1st sec ***********************/
+/* grid */
+.Grid-Sec {
+  display: grid;
+  grid-auto-columns: 1fr;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto auto auto auto auto auto auto;
+  gap: 16px 0px;
+  grid-template-areas:
+    "active"
+    "table"
+    "bills"
+    "budget"
+    "compare"
+    "accounts"
+    "credit";
+}
+
+/* ************************* start 2nd sec ***********************/
+.Activities {
+  padding: 1rem;
+  background-color: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  grid-area: active;
+}
+.Activities h2 {
+  font-family: var(--semi-bold);
+  font-size: 1rem;
+  margin-bottom: 24px;
+}
+/* cards */
+.Activities .New-Acc,
+.New-Card {
+  display: flex;
+  padding: 12px;
+  gap: 12px;
+  border-left: 4px solid;
+  border-radius: 8px;
+}
+/* acc card */
+.Activities .New-Acc {
+  background-color: #eff6ff;
+  border-color: #2b7fff;
+  margin-bottom: 12px;
+}
+/*  card card */
+.Activities .New-Card {
+  background-color: #f0fdf4;
+  border-color: #00c950;
+}
+/* cards icon */
+.Activities .New-Acc .Acc-Icon,
+.New-Card .Card-Icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 32px;
+  height: 32px;
+  background-color: #6a7282;
+  font-size: 14px;
+  border-radius: 50%;
+}
+/* acc icon */
+.Activities .New-Acc .Acc-Icon {
+  color: #155dfb;
+  background-color: #dbeafe;
+}
+/* card icon */
+.Activities .New-Card .Card-Icon {
+  color: #00a63e;
+  background-color: #dcfce7;
+}
+/* cards text */
+.Activities .New-Acc .Acc-Text,
+.New-Card .Card-Text {
+  width: 100%;
+  font-family: var(--semi-bold);
+  font-size: 12px;
+}
+.Activities .New-Acc .Acc-header,
+.New-Card .Card-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+.Activities .New-Acc .Acc-header h3,
+.New-Card .Card-header h3 {
+  font-family: var(--bold);
+  font-size: 14px;
+}
+.Activities .New-Acc .Acc-header p,
+.New-Card .Card-header p {
+  font-family: var(--medium);
+}
+.Activities .New-Acc .Acc-header p {
+  color: #155dfb;
+}
+.Activities .New-Card .Card-header p {
+  color: #00a63e;
+}
+.Activities .New-Acc .Acc-Text > p,
+.New-Card .Card-Text > p {
+  margin-bottom: 8px;
+  color: #4a5565;
+}
+.Activities .New-Acc .Acc-Text > span,
+.New-Card .Card-Text > span {
+  color: #4a5565;
+}
+/* BTN */
+.Activities-Btn {
+  width: 100%;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #f3f4f6;
+}
+.Activities-Btn button {
+  width: 100%;
+  background-color: #fff;
+  font-family: var(--medium);
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+  color: #155dfb;
+  transition: all 0.3s;
+}
+.Activities-Btn button:hover {
+  color: #1447e6;
+}
+/* ************************* end 2nd sec ***********************/
+/* ************************* start 3rd sec ***********************/
+.Table-Sec {
+  padding: 1rem;
+  background-color: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  overflow: hidden;
+  grid-area: table;
+}
+/* sec header */
+.Table-Sec .sEc-Header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+.Table-Sec .sEc-Header h2 {
+  font-size: 1rem;
+  font-family: var(--semi-bold);
+}
+.Table-Sec .sEc-Header span {
+  color: #4a5565;
+  cursor: pointer;
+  font-size: 12px;
+  font-family: var(--medium);
+  transition: all 0.3s;
+}
+.Table-Sec .sEc-Header span:hover {
+  color: #000;
+}
+/* table */
+/* table header */
+.The-Table table {
+  border-collapse: collapse;
+}
+.The-Table table thead {
+  font-family: var(--semi-bold);
+  color: #364153;
+  font-size: 12px;
+}
+.The-Table {
+  overflow-x: auto;
+}
+.The-Table table {
+  width: 600px;
+  font-size: 12px;
+  font-family: var(--semi-bold);
+}
+.The-Table table thead tr {
+  border-bottom: 1px solid;
+}
+.The-Table table thead td {
+  padding: 8px 4px;
+}
+/* table body */
+/*  1st cul */
+.The-Table tbody td {
+  padding: 8px 4px;
+}
+.The-Table tbody td .St-Cul {
+  display: flex;
+  gap: 12px;
+  font-size: 12px;
+}
+.The-Table tbody td .St-Cul .tExt h3 {
+  font-family: var(--medium);
+  font-weight: 500;
+}
+.The-Table tbody td .St-Cul .tExt p {
+  font-family: var(--semi-bold);
+  color: #4a5565;
+}
+
+.The-Table .iMg {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+.The-Table .iMg img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+.Row-2 .iMg {
+  background-color: #ffedd4;
+  color: #f54900;
+}
+.Row-3 .iMg {
+  background-color: #dbeafe;
+  color: #155dfb;
+}
+.Row-6 .iMg {
+  background-color: #ffe2e2;
+  color: #e7000b;
+}
+.Row-7 .iMg {
+  background-color: #e0e7ff;
+  color: #4f39f6;
+}
+.Row-8 .iMg {
+  background-color: #cefafe;
+  color: #0092b8;
+}
+.Row-9 .iMg {
+  background-color: #d0fae5;
+  color: #009966;
+}
+
+/* 2nd cul */
+.The-Table tbody td span {
+  font-family: var(--medium);
+  font-size: 12px;
+  padding: 2px 10px;
+  background-color: #dcfce7;
+  color: #026630;
+  border-radius: 20px;
+}
+.The-Table tbody td span i {
+  margin-left: 4px;
+}
+.Row-2 .Cat span {
+  background-color: #ffedd4;
+  color: #9f2d00;
+}
+.Row-3 .Cat span {
+  background-color: #dbeafe;
+  color: #193cb8;
+}
+.Row-4 .Cat span {
+  background-color: #f3e8ff;
+  color: #6e11b0;
+}
+.Row-6 .Cat span {
+  background-color: #ffe2e2;
+  color: #9f0712;
+}
+.Row-7 .Cat span {
+  background-color: #e0e7ff;
+  color: #372aac;
+}
+.Row-8 .Cat span {
+  background-color: #cefafe;
+  color: #005f78;
+}
+.Row-1 .Cat span,
+.Row-5 .Cat span,
+.Row-9 .Cat span {
+  background-color: #d0fae5;
+  color: #006045;
+}
+/* 3rd cul */
+tbody .Date {
+  color: #4a5565;
+}
+/* 4th cul */
+tbody .Comp {
+  color: #026630;
+}
+tbody .Row-6 .Pnd {
+  background-color: #fef9c2;
+  color: #894b00;
+}
+/* 5th cul */
+tbody .Row-1 .Pri,
+.Row-5 .Pri {
+  color: #00a63e;
+}
+/* ************************* end 3rd sec ***********************/
+/* ************************* start 4th sec ***********************/
+.Bills {
+  padding: 24px;
+  background-color: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  font-family: var(--semi-bold);
+  grid-area: bills;
+}
+.Bills .sEc-Header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+.Bills .sEc-Header h2 {
+  font-size: 18px;
+  font-family: var(--semi-bold);
+}
+.Bills .sEc-Header span {
+  color: #4a5565;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: var(--medium);
+  transition: all 0.3s;
+}
+.Bills .sEc-Header span:hover {
+  color: #000;
+}
+.Bills .Money,
+.Money-Inf {
+  text-align: center;
+}
+.Bills .Money {
+  font-family: var(--bold);
+  font-size: 30px;
+}
+.Bills .Money-Inf {
+  font-size: 14px;
+  color: #4a5565;
+}
+.Bills .Text {
+  margin-bottom: 16px;
+}
+/* bills boxes */
+.Bills .Bills-Inf {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  font-size: 12px;
+}
+.Bills-Inf .bill-1,
+.bill-2,
+.bill-3,
+.bill-4 {
+  background-color: #f9fafb;
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #f9fafb;
+  border-radius: 12px;
+}
+/* icon */
+.Bills-Inf .Icon {
+  width: 32px;
+  height: 32px;
+  margin: 0 auto 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  border-radius: 10px;
+  background-color: #0092b8;
+}
+.bill-1 .Icon {
+  background-color: #dbeafe;
+  color: #155dfb;
+}
+.bill-2 .Icon {
+  background-color: #fef9c2;
+  color: #d08700;
+}
+.bill-3 .Icon {
+  background-color: #dcfce7;
+  color: #00a63e;
+}
+.bill-4 .Icon {
+  background-color: #ffe2e2;
+  color: #e7000b;
+}
+/* text */
+.Bills-Inf .Inf {
+  color: #6a7282;
+}
+.Bills-Inf .Pri {
+  font-size: 1rem;
+}
+.bill-1 .Date {
+  color: #fb2c36;
+}
+.bill-2 .Date {
+  color: #ff6900;
+}
+.bill-3 .Date {
+  color: #00c950;
+}
+.bill-4 .Date {
+  color: #6a7282;
+}
+
+/* ************************* end 4th sec ***********************/
+/* ************************* start 5th sec ***********************/
+.Budget {
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  font-family: var(--semi-bold);
+  grid-area: budget;
+}
+.Budget .sEc-Header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+.Budget .sEc-Header h2 {
+  font-size: 18px;
+}
+.Budget .sEc-Header span {
+  color: #4a5565;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: var(--medium);
+  transition: all 0.3s;
+}
+.Budget .sEc-Header span:hover {
+  color: #000;
+}
+/* total budget */
+.Budget .Total-budget {
+  padding: 1rem;
+  margin-bottom: 24px;
+  background-color: #eef4ff;
+  border: 1px solid #dbeafe;
+  border-radius: 12px;
+}
+/* top text */
+.Budget .Total-budget .Top-Text {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+/* right text */
+.Total-budget .Top-Text .r-Text .t-Text {
+  font-family: var(--medium);
+  font-size: 14px;
+  color: #155dfb;
+}
+.Total-budget .Top-Text .r-Text .b-Text {
+  font-family: var(--bold);
+  font-size: 24px;
+  color: #1c398e;
+}
+/* left text */
+.Total-budget .Top-Text .l-Text .t-Text {
+  font-size: 14px;
+  color: #6a7282;
+}
+.Total-budget .Top-Text .l-Text .b-Text {
+  font-size: 18px;
+  color: #00a63e;
+}
+/* m text */
+.Total-budget .M-Text {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-bottom: 4px;
+  color: #4a5565;
+}
+/* Bar */
+.Total-budget .Bar {
+  position: relative;
+}
+.Total-budget .Bar .Bar-1 {
+  position: absolute;
+  width: 100%;
+  height: 8px;
+  background-color: #e5e7eb;
+  border-radius: 12px;
+}
+.Total-budget .Bar .Bar-2 {
+  position: absolute;
+  width: 82.5%;
+  height: 8px;
+  background-image: linear-gradient(to right, #2b7fff 0%, #615fff 100%);
+  border-radius: 12px;
+}
+/* budget cards */
+
+.Budget-cards .cArd-1,
+.cArd-2,
+.cArd-3,
+.cArd-4 {
+  border: 1px solid #e5e7ebcc;
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  transition: all 0.3s;
+}
+.Budget-cards .cArd-4 {
+  margin: 0;
+}
+/* Cards Hover */
+.Budget-cards .cArd-1:hover {
+  background-color: #f5f6f8;
+  transform: translateY(-1px);
+  box-shadow: 0px 2px 3px #00000033;
+}
+.Budget-cards .cArd-2:hover {
+  background-color: #f5f6f8;
+  transform: translateY(-1px);
+  box-shadow: 0px 2px 3px #00000033;
+}
+.Budget-cards .cArd-3:hover {
+  background-color: #f5f6f8;
+  transform: translateY(-1px);
+  box-shadow: 0px 2px 3px #00000033;
+}
+.Budget-cards .cArd-4:hover {
+  background-color: #f5f6f8;
+  transform: translateY(-1px);
+  box-shadow: 0px 2px 3px #00000033;
+}
+/* icon */
+.Budget-cards .Text .r-Text .icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #2b7fff;
+  border-radius: 12px;
+}
+/* card 1 */
+.Budget-cards .cArd-1 .Text .r-Text .icon {
+  background-color: #ffedd4;
+  color: #f54900;
+}
+/* card 2 */
+.Budget-cards .cArd-2 .Text .r-Text .icon {
+  background-color: #ffedd4;
+  color: #e7000b;
+}
+/* card 3 */
+.Budget-cards .cArd-3 .Text .r-Text .icon {
+  background-color: #fce7f3;
+  color: #e60076;
+}
+/* card 4 */
+.Budget-cards .cArd-4 .Text .r-Text .icon {
+  background-color: hsl(141, 84%, 93%);
+  color: #00a63e;
+}
+/* text */
+.Budget-cards .Text {
+  display: flex;
+  flex-flow: row-reverse;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+/* r text */
+.Budget-cards .Text .r-Text {
+  display: flex;
+  flex-flow: row;
+  gap: 12px;
+}
+.Budget-cards .Text .r-Text .Text {
+  display: block;
+}
+.Budget-cards .Text .r-Text .Text .t-Text {
+  font-family: var(--medium);
+  font-size: 1rem;
+}
+.Budget-cards .Text .r-Text .Text .b-Text {
+  font-size: 12px;
+  color: #6a7282;
+}
+/* l text */
+.Budget-cards .Text .l-Text span {
+  padding: 2px 8px;
+  font-family: var(--medium);
+  font-size: 12px;
+  background-color: #00c950;
+  border-radius: 12px;
+}
+.Budget-cards .Text .l-Text p {
+  font-family: var(--medium);
+  font-size: 1rem;
+}
+/* card 1 */
+.Budget-cards .cArd-1 .Text .l-Text span {
+  background-color: rgb(220, 252, 231);
+  color: rgb(22, 101, 52);
+}
+/* card 2 */
+.Budget-cards .cArd-2 .Text .l-Text span {
+  background-color: rgb(254, 226, 226);
+  color: rgb(153, 27, 27);
+}
+/* card 3 */
+.Budget-cards .cArd-3 .Text .l-Text span {
+  background-color: rgb(254, 243, 199);
+  color: rgb(146, 64, 14);
+}
+/* card 4 */
+.Budget-cards .cArd-4 .Text .l-Text span {
+  background-color: rgb(220, 252, 231);
+  color: rgb(22, 101, 52);
+}
+/* bars */
+.Budget-cards .Bar {
+  position: relative;
+}
+.Budget-cards .Bar .Bar-1 {
+  position: absolute;
+  width: 100%;
+  height: 8px;
+  background-color: #e5e7eb;
+  border-radius: 12px;
+}
+.Budget-cards .Bar .Bar-2 {
+  position: absolute;
+  height: 8px;
+  border-radius: 12px;
+}
+/* card 1 */
+.Budget-cards .cArd-1 .Bar .Bar-2 {
+  width: 50%;
+  background-color: #ff6900;
+}
+/* card 2 */
+.Budget-cards .cArd-2 .Bar .Bar-2 {
+  width: 100%;
+  background-color: #fb2c36;
+}
+/* card 3 */
+.Budget-cards .cArd-3 .Bar .Bar-2 {
+  width: 80%;
+  background-color: #f6339a;
+}
+/* card 4 */
+.Budget-cards .cArd-4 .Bar .Bar-2 {
+  width: 86%;
+  background-color: #00c950;
+}
+/* ************************* end 5th sec ***********************/
+/* ************************* start 6th sec ***********************/
+.Compare {
+  padding: 24px;
+  background-color: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  font-size: 12px;
+  font-family: var(--semi-bold);
+  grid-area: compare;
+}
+.Compare .sEc-Header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+.Compare .sEc-Header h2 {
+  font-size: 18px;
+}
+.Compare .sEc-Header span {
+  color: #4a5565;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: var(--medium);
+  transition: all 0.3s;
+}
+.Compare .sEc-Header span:hover {
+  color: #000;
+}
+/* shape  */
+.Compare .Shape {
+  display: flex;
+  justify-content: center;
+  color: #64748b;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.Compare .Shape .l-square,
+.r-square {
+  display: flex;
+  flex-flow: row-reverse;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+.Compare .Shape .r-square .Square {
+  width: 12px;
+  height: 12px;
+  background: #ef4444;
+}
+.Compare .Shape .l-square .Square {
+  width: 12px;
+  height: 12px;
+  background: #10b981;
+}
+/* Bars */
+.Compare .bArs {
+  padding: 16px 0;
+  display: flex;
+}
+.Compare .bArs .bAr-1,
+.bAr-2,
+.bAr-3,
+.bAr-4 {
+  margin: 0 4px;
+  width: calc(25% - 4px);
+  display: flex;
+  flex-flow: column;
+  justify-content: center;
+  align-items: center;
+}
+.Compare .bArs .bar {
+  display: flex;
+  align-items: end;
+  gap: 2px;
+  height: 160px;
+}
+.Compare .bArs .bar .l-bar {
+  width: 16px;
+  height: 95px;
+  border-radius: 3px 3px 0 0;
+  background-color: #10b981;
+  transition: all 0.3s;
+}
+.Compare .bArs .bar .l-bar:hover {
+  background-color: #40c79a;
+}
+.Compare .bArs .bar .r-bar {
+  width: 16px;
+  height: 42px;
+  border-radius: 3px 3px 0 0;
+  background-color: #ef4444;
+  transition: all 0.3s;
+}
+.Compare .bArs .bar .r-bar:hover {
+  background-color: #f26969;
+}
+.Compare .bArs .bAr-2 .bar .l-bar {
+  height: 98px;
+}
+.Compare .bArs .bAr-2 .bar .r-bar {
+  height: 45px;
+}
+.Compare .bArs .bAr-3 .bar .l-bar {
+  height: 92px;
+}
+.Compare .bArs .bAr-3 .bar .r-bar {
+  height: 38px;
+}
+.Compare .bArs .bAr-4 .bar .l-bar {
+  height: 96px;
+}
+.Compare .bArs .bAr-4 .bar .r-bar {
+  height: 45px;
+}
+
+.Compare .bArs .bAr-1 p,
+.bAr-2 p,
+.bAr-3 p,
+.bAr-4 p {
+  margin-top: 8px;
+  color: #64748b;
+}
+/* ************************* end 6th sec ***********************/
+/* ************************* start 7th sec ***********************/
+.Accounts {
+  padding: 24px;
+  background-color: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-family: var(--semi-bold);
+  grid-area: accounts;
+}
+.Accounts .sEc-Header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+.Accounts .sEc-Header h2 {
+  font-size: 18px;
+}
+.Accounts .sEc-Header span {
+  color: #4a5565;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: var(--medium);
+  transition: all 0.3s;
+}
+.Accounts .sEc-Header span:hover {
+  color: #000;
+}
+/* cards */
+.Accounts .Cards .Card-1,
+.Card-2,
+.Card-3 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid #f3f4f6;
+  border-radius: 12px;
+  background-color: #f9fafb;
+}
+/* icon */
+.Accounts .Cards .r-Cul {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.Accounts .Cards .r-Cul .Icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+}
+/* card 1 */
+.Accounts .Cards .Card-1 .r-Cul .Icon {
+  background-color: #dbeafe;
+  color: #155dfb;
+}
+/* card 1 */
+.Accounts .Cards .Card-2 .r-Cul .Icon {
+  background-color: #dcfce7;
+  color: #00a63e;
+}
+/* card 1 */
+.Accounts .Cards .Card-3 .r-Cul .Icon {
+  background-color: #f3e8ff;
+  color: #9810fa;
+}
+.Accounts .Cards .Card-3 {
+  margin: 0;
+}
+
+/* text */
+.Accounts .Cards .r-Cul p {
+  font-family: var(--medium);
+}
+.Accounts .Cards .r-Cul span {
+  font-size: 12px;
+  color: #6a7282;
+}
+.Accounts .Cards .Card-3 .l-Cul p {
+  color: #e7000b;
+}
+
+/* ************************* end 7th sec ***********************/
+/* ************************* start 8th sec ***********************/
+.Credit-Card {
+  padding: 24px;
+  background-color: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  font-size: 12px;
+  font-family: var(--semi-bold);
+  grid-area: credit;
+}
+.Credit-Card .sEc-Header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+.Credit-Card .sEc-Header h2 {
+  font-size: 18px;
+}
+.Credit-Card .sEc-Header span {
+  color: #4a5565;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: var(--medium);
+  transition: all 0.3s;
+}
+.Credit-Card .sEc-Header span:hover {
+  color: #000;
+}
+/* Cards */
+/* card 1 */
+
+.Credit-Card .Flip-Cards .card {
+  width: 100%;
+  height: 208px;
+  margin-bottom: 1rem;
+  position: relative;
+  perspective: 1000px;
+}
+.Credit-Card .Flip-Cards .card .Inner {
+  width: 100%;
+  height: 100%;
+  margin-bottom: 1rem;
+  position: absolute;
+  transition: all 0.7s;
+  transform-style: preserve-3d;
+}
+.Credit-Card .Flip-Cards .card .Inner:hover {
+  transform: rotateY(180deg);
+}
+/* front */
+.Credit-Card .Flip-Cards .card .Front,
+.Back {
+  width: 100%;
+  height: 100%;
+  background-color: #372aac;
+  color: #fff;
+  padding: 28px;
+  border-radius: 12px;
+  position: absolute;
+}
+.Credit-Card .Flip-Cards .card .Front span {
+  padding: 6px 10px;
+  position: absolute;
+  top: 10px;
+  left: 12px;
+  font-family: var(--bold);
+  font-size: 11px;
+  background-color: #ffffff24;
+  backdrop-filter: blur(4px);
+  border-radius: 20px;
+}
+.Credit-Card .Flip-Cards .card .Front .T-Card {
+  font-family: var(--bold);
+  display: flex;
+  flex-flow: row-reverse;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 32px;
+}
+.Credit-Card .Flip-Cards .card .Front .T-Card .shape {
+  width: 48px;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 6px;
+  background-color: #ffffff33;
+}
+.Credit-Card .Flip-Cards .card .Front .T-Card .shape div {
+  width: 26px;
+  height: 18px;
+  border-radius: 6px;
+  background-color: #ffffff66;
+}
+.Credit-Card .Flip-Cards .card .Front .B-Card {
+  margin-bottom: 1rem;
+}
+.Credit-Card .Flip-Cards .card .Front .B-Card > p {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+.Credit-Card .Flip-Cards .card .Front .B-Card .Exp-Name {
+  display: flex;
+  flex-flow: row-reverse;
+  align-items: center;
+  justify-content: space-between;
+}
+.Credit-Card .Flip-Cards .card .Front .B-Card .Exp-Name .t-teXt {
+  font-size: 12px;
+  color: #dbeafe;
+}
+.Credit-Card .Flip-Cards .card .Front .B-Card .Exp-Name .b-teXt {
+  font-family: var(--medium);
+  font-size: 14px;
+}
+.Credit-Card .Flip-Cards .card .Front .B-Card .Exp-Name .Date {
+  font-family: var(--medium);
+  font-size: 14px;
+}
+/* back */
+
+.Credit-Card .Flip-Cards .card .Inner .Back {
+  background-image: linear-gradient(
+    120deg,
+    rgb(5, 16, 38),
+    rgb(11, 18, 32) 45%,
+    rgb(15, 23, 36)
+  );
+  padding: 1rem;
+  backface-visibility: hidden;
+  transform: rotateY(180deg);
+}
+.Credit-Card .Flip-Cards .card .Back .T-Stripe {
+  margin-top: 6px;
+  width: 100%;
+  height: 39px;
+  background-image: linear-gradient(
+    90deg,
+    rgb(0, 0, 0),
+    rgb(17, 17, 17) 40%,
+    rgb(43, 43, 43)
+  );
+  border-radius: 3px;
+}
+.Credit-Card .Flip-Cards .card .Back > P {
+  margin-top: 8px;
+  font-size: 10px;
+  color: #ffffff7a;
+}
+.Credit-Card .Flip-Cards .card .Back .M-Stripe {
+  padding: 6px 8px;
+  margin-top: 10px;
+  background-color: #fff;
+  color: #111827;
+  border-radius: 4px;
+  font-family: var(--bold);
+  font-size: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.Credit-Card .Flip-Cards .card .Back .M-Stripe .Stripe {
+  height: 12px;
+  width: 100%;
+  background-image: linear-gradient(90deg, #0000000f, #0000002e, #0000000f);
+}
+.Credit-Card .Flip-Cards .card .Back .M-Stripe .Num {
+  margin-left: 8px;
+}
+.Credit-Card .Flip-Cards .card .Back .card-footer {
+  margin-top: 12px;
+  display: flex;
+  justify-content: flex-end;
+}
+.Credit-Card .Flip-Cards .card .Back .card-footer .Cvv p {
+  color: #d1d5db;
+  font-size: 12px;
+}
+.Credit-Card .Flip-Cards .card .Back .card-footer .Cvv .Cvv-Num {
+  background-color: #fff;
+  color: #111827;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-family: var(--bold);
+  font-size: 1rem;
+}
+/* CARD 2 */
+.Credit-Card .Flip-Cards .caRd-2 .Front {
+  background-color: #c70036;
+}
+.Credit-Card .Flip-Cards .caRd-2 .Front .B-Card .Exp-Name .t-teXt {
+  color: #ffe2e2;
+}
+/* CARD 3 */
+.Credit-Card .Flip-Cards .caRd-3 {
+  margin: 0;
+}
+.Credit-Card .Flip-Cards .caRd-3 .Front {
+  background-color: #193cb8;
+}
+.Credit-Card .Flip-Cards .caRd-3 .Front .B-Card .Exp-Name .t-teXt {
+  color: #d1d5db;
+}
+.Credit-Card .Flip-Cards .caRd-3 .Front .B-Card .Exp-Name .Date {
+  color: #06df72;
+}
+/* ************************* end 8th sec ***********************/
